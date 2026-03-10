@@ -1,0 +1,13 @@
+# Nisab.ai - Online Zakat Calculator
+
+## Purpose
+Nisab.ai provides a precise, live-rate Zakat calculator for Muslims to fulfill their third pillar of Islam with accuracy and ease.
+
+## Key Features
+- Live gold and silver price integration.
+- Business Zakat calculator for inventory and cash.
+- Nisab threshold tracking.
+
+## Technical Details
+- Web-based calculator.
+- No personal data storage (Private).

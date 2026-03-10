@@ -1,0 +1,3 @@
+Contact: mailto:contact@nisab.ai
+Preferred-Languages: en
+Canonical: https://nisab.ai/.well-known/security.txt

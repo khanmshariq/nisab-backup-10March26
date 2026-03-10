@@ -1,0 +1,39 @@
+User-agent: *
+Content-Signal: search=yes, ai-train=no
+Allow: /
+
+# Block internal / backend routes
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /?
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Sitemap
+Sitemap: https://nisab.ai/sitemap.xml
